@@ -23,9 +23,9 @@ import java.util.*;
 public class Main extends Application {
     //Объявление переменных для корректной работы
     //#region Запись информации для подключения
-    static String url = "jdbc:postgresql://Nikita-MSI:5432/TrafficsPoliceDataBase";
-    static String name = "postgres";
-    static String pass = "REDACTED_PASSWORD";
+    static String url = System.getenv("DB_URL");
+    static String name = System.getenv("DB_USER");
+    static String pass = System.getenv("DB_PASSWORD");
     //#endregion
 
     //#region Создание переменных для работы со столбцами вкладки просмотра информации о пользователе
